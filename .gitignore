@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Generated full corpus data
+sources/*/data/raw/
+sources/*/data/documents/
+sources/*/data/units/
+sources/*/data/derived/
+sources/*/data/registry/
+
+# Local logs and temporary files
+*.log
+tmp/
+temp/

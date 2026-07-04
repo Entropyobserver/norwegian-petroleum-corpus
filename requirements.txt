@@ -1,0 +1,11 @@
+beautifulsoup4
+lxml
+requests
+tqdm
+pandas
+numpy
+matplotlib
+seaborn
+torch
+transformers
+pdfplumber
